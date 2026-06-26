@@ -5,6 +5,8 @@
 ## Introduction
 This dashboard/Project is a continuation of the previously done jobs dashboard following **Luke Barousse's Youtube Course for Power Bi**. In this dashboard I explore more advanced techniques in Power Bi compared to the previous project.
 
+[View the Previous Dashboard here](https://github.com/keithnyathi/Power_Bi_Jobs_Dashboard)
+
 ## Skills Acquired from the project
 
 - ⚙️ **ETL**: Utilized Power Query to extract the data from the csv,  transforming the column data types(dates, monetary data into currency), creating dimensional tables as well as calculated columns and measures.
